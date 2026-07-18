@@ -1,5 +1,8 @@
-def main():
-    print("Hello from docsense!")
+from src.cli.main import main as cli_main
+
+
+def main() -> None:
+    cli_main()
 
 
 if __name__ == "__main__":
